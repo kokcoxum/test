@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Персональное задание для Нелли Зверевой</title>
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  /* Common style patterns */
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --status-bg-opacity: 0.15;
+  --status-border-opacity: 0.25;
+
+  /* RGB versions for opacity control */
+  --color-success-rgb: 33, 128, 141;
+  --color-error-rgb: 192, 21, 47;
+  --color-warning-rgb: 168, 75, 47;
+  --color-info-rgb: 98, 108, 113;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04),
+    0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+}
+
+/* Dark mode colors */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+    --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    --color-border-secondary: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-select-caret: rgba(var(--color-gray-200-rgb), 0.8);
+
+    --color-success-rgb: var(--color-teal-300-rgb);
+    --color-error-rgb: var(--color-red-400-rgb);
+    --color-warning-rgb: var(--color-orange-400-rgb);
+    --color-info-rgb: var(--color-gray-300-rgb);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
+    format('woff2');
+}
+
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: var(--font-size-base);
+    font-family: var(--font-family-base);
+    line-height: var(--line-height-normal);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* App Container */
+.app-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-32) var(--space-20);
+    min-height: 100vh;
+}
+
+/* Progress Bar */
+.progress-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--color-secondary);
+    z-index: 1000;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--color-primary);
+    transition: width 0.5s var(--ease-standard);
+    width: 0;
+}
+
+/* Screen Base */
+.screen {
+    display: none;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s var(--ease-standard), transform 0.4s var(--ease-standard);
+}
+
+.screen.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    text-align: center;
+    padding: var(--space-32) 0;
+}
+
+.welcome-icon {
+    font-size: 80px;
+    margin-bottom: var(--space-24);
+    display: block;
+}
+
+.welcome-title {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--space-16);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-tight);
+}
+
+.welcome-subtitle {
+    font-size: var(--font-size-2xl);
+    color: var(--color-primary);
+    font-weight: var(--font-weight-medium);
+    margin-bottom: var(--space-24);
+}
+
+.welcome-description {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-32);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Question Card */
+.question-card {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-card-border);
+    padding: var(--space-32) var(--space-24);
+    margin-bottom: var(--space-24);
+    box-shadow: var(--shadow-md);
+}
+
+.question-number {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    font-weight: var(--font-weight-medium);
+    margin-bottom: var(--space-12);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.question-text {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin-bottom: var(--space-24);
+    line-height: var(--line-height-tight);
+}
+
+/* Star Rating */
+.star-rating {
+    display: flex;
+    gap: var(--space-12);
+    justify-content: center;
+    margin: var(--space-24) 0;
+}
+
+.star {
+    font-size: 48px;
+    cursor: pointer;
+    transition: all 0.2s var(--ease-standard);
+    opacity: 0.3;
+    user-select: none;
+}
+
+.star:hover,
+.star.active {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.star.active {
+    filter: drop-shadow(0 2px 4px rgba(var(--color-teal-500-rgb), 0.3));
+}
+
+/* Checkboxes */
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    padding: var(--space-16);
+    background: var(--color-bg-1);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s var(--ease-standard);
+    user-select: none;
+}
+
+.checkbox-item:hover {
+    background: var(--color-bg-3);
+    border-color: var(--color-primary);
+}
+
+.checkbox-item.checked {
+    background: var(--color-bg-3);
+    border-color: var(--color-primary);
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: var(--space-12);
+    cursor: pointer;
+    accent-color: var(--color-primary);
+}
+
+.checkbox-label {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    flex: 1;
+}
+
+.other-input {
+    margin-top: var(--space-12);
+    width: 100%;
+    padding: var(--space-12);
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-base);
+    font-family: var(--font-family-base);
+    transition: border-color 0.2s var(--ease-standard);
+}
+
+.other-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Textarea */
+.textarea-input {
+    width: 100%;
+    min-height: 150px;
+    padding: var(--space-16);
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-family-base);
+    resize: vertical;
+    transition: border-color 0.2s var(--ease-standard);
+}
+
+.textarea-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Radio Group */
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    padding: var(--space-16);
+    background: var(--color-bg-1);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s var(--ease-standard);
+    user-select: none;
+}
+
+.radio-item:hover {
+    background: var(--color-bg-3);
+    border-color: var(--color-primary);
+}
+
+.radio-item.checked {
+    background: var(--color-bg-3);
+    border-color: var(--color-primary);
+}
+
+.radio-item input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin-right: var(--space-12);
+    cursor: pointer;
+    accent-color: var(--color-primary);
+}
+
+.radio-label {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    flex: 1;
+}
+
+.radio-emoji {
+    font-size: var(--font-size-2xl);
+    margin-right: var(--space-12);
+}
+
+/* Summary Screen */
+.summary-card {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-card-border);
+    padding: var(--space-24);
+    margin-bottom: var(--space-20);
+    box-shadow: var(--shadow-sm);
+}
+
+.summary-title {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--space-24);
+    text-align: center;
+}
+
+.summary-item {
+    margin-bottom: var(--space-24);
+    padding-bottom: var(--space-24);
+    border-bottom: 1px solid var(--color-card-border-inner);
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.summary-question {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    font-weight: var(--font-weight-medium);
+    margin-bottom: var(--space-8);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.summary-answer {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.summary-stars {
+    font-size: var(--font-size-2xl);
+}
+
+/* Completion Screen */
+.completion-screen {
+    text-align: center;
+    padding: var(--space-32) 0;
+}
+
+.completion-icon {
+    font-size: 100px;
+    margin-bottom: var(--space-24);
+    display: inline-block;
+}
+
+.completion-title {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--space-16);
+}
+
+.completion-text {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-16);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.completion-subtitle {
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    font-weight: var(--font-weight-medium);
+    margin-bottom: var(--space-32);
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    padding: var(--space-16) var(--space-32);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    border: none;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s var(--ease-standard);
+    font-family: var(--font-family-base);
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: var(--color-btn-primary-text);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:active {
+    background: var(--color-primary-active);
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background: var(--color-secondary);
+    color: var(--color-text);
+}
+
+.btn-secondary:hover {
+    background: var(--color-secondary-hover);
+}
+
+.btn-secondary:active {
+    background: var(--color-secondary-active);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.button-group {
+    display: flex;
+    gap: var(--space-16);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Validation Message */
+.validation-message {
+    color: var(--color-error);
+    font-size: var(--font-size-sm);
+    margin-top: var(--space-12);
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.2s var(--ease-standard);
+}
+
+.validation-message.show {
+    opacity: 1;
+}
+
+/* Success Animation */
+@keyframes successPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.success-animation {
+    animation: successPulse 0.6s var(--ease-standard);
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+    .app-container {
+        padding: var(--space-20) var(--space-16);
+    }
+
+    .welcome-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .welcome-subtitle {
+        font-size: var(--font-size-xl);
+    }
+
+    .welcome-icon {
+        font-size: 60px;
+    }
+
+    .question-card {
+        padding: var(--space-24) var(--space-16);
+    }
+
+    .question-text {
+        font-size: var(--font-size-xl);
+    }
+
+    .star {
+        font-size: 36px;
+    }
+
+    .star-rating {
+        gap: var(--space-8);
+    }
+
+    .checkbox-label,
+    .radio-label {
+        font-size: var(--font-size-base);
+    }
+
+    .summary-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .completion-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .completion-icon {
+        font-size: 80px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Welcome Screen -->
+        <div class="screen active" id="welcomeScreen">
+            <div class="welcome-screen">
+                <span class="welcome-icon">🌟</span>
+                <h1 class="welcome-title">Персональное задание для Нелли Зверевой</h1>
+                <p class="welcome-subtitle">Нелли, твоё мнение важно для нас! 🌟</p>
+                <p class="welcome-description">
+                    Ответь на несколько вопросов — это займёт всего 5-7 минут. Твой опыт поможет нам улучшить процесс.
+                </p>
+                <button class="btn btn-primary" onclick="startSurvey()">Начать опрос</button>
+            </div>
+        </div>
+
+        <!-- Question 1: Star Rating -->
+        <div class="screen" id="question1Screen">
+            <div class="question-card">
+                <div class="question-number">Вопрос 1 из 4</div>
+                <h2 class="question-text">Как ты оцениваешь свой опыт с нами на данный момент?</h2>
+                <div class="star-rating" id="starRating">
+                    <span class="star" data-value="1" onclick="selectStar(1)">⭐️</span>
+                    <span class="star" data-value="2" onclick="selectStar(2)">⭐️</span>
+                    <span class="star" data-value="3" onclick="selectStar(3)">⭐️</span>
+                    <span class="star" data-value="4" onclick="selectStar(4)">⭐️</span>
+                    <span class="star" data-value="5" onclick="selectStar(5)">⭐️</span>
+                </div>
+                <div class="validation-message" id="validation1">Пожалуйста, выбери оценку</div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goToScreen('welcomeScreen')">← Назад</button>
+                <button class="btn btn-primary" onclick="nextQuestion(1)">Далее →</button>
+            </div>
+        </div>
+
+        <!-- Question 2: Checkboxes -->
+        <div class="screen" id="question2Screen">
+            <div class="question-card">
+                <div class="question-number">Вопрос 2 из 4</div>
+                <h2 class="question-text">Какой момент процесса показался самым сложным?</h2>
+                <div class="checkbox-group">
+                    <label class="checkbox-item" id="checkboxItem1">
+                        <input type="checkbox" name="difficulty" value="Первоначальная регистрация" onchange="toggleCheckbox(this)">
+                        <span class="checkbox-label">Первоначальная регистрация</span>
+                    </label>
+                    <label class="checkbox-item" id="checkboxItem2">
+                        <input type="checkbox" name="difficulty" value="Подтверждение документов" onchange="toggleCheckbox(this)">
+                        <span class="checkbox-label">Подтверждение документов</span>
+                    </label>
+                    <label class="checkbox-item" id="checkboxItem3">
+                        <input type="checkbox" name="difficulty" value="Платежи" onchange="toggleCheckbox(this)">
+                        <span class="checkbox-label">Платежи</span>
+                    </label>
+                    <label class="checkbox-item" id="checkboxItem4">
+                        <input type="checkbox" name="difficulty" value="Ожидание результатов" onchange="toggleCheckbox(this)">
+                        <span class="checkbox-label">Ожидание результатов</span>
+                    </label>
+                    <label class="checkbox-item" id="checkboxItem5">
+                        <input type="checkbox" name="difficulty" value="Что-то другое" onchange="toggleCheckbox(this); toggleOtherInput(this)">
+                        <span class="checkbox-label">Что-то другое</span>
+                    </label>
+                    <input type="text" class="other-input" id="otherInput" placeholder="Напиши, что именно..." style="display: none;">
+                </div>
+                <div class="validation-message" id="validation2">Пожалуйста, выбери хотя бы один вариант</div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goToScreen('question1Screen')">← Назад</button>
+                <button class="btn btn-primary" onclick="nextQuestion(2)">Далее →</button>
+            </div>
+        </div>
+
+        <!-- Question 3: Textarea -->
+        <div class="screen" id="question3Screen">
+            <div class="question-card">
+                <div class="question-number">Вопрос 3 из 4</div>
+                <h2 class="question-text">Что бы ты изменила в процессе, чтобы было комфортнее?</h2>
+                <textarea class="textarea-input" id="textareaInput" placeholder="Напиши своё мнение в свободной форме..."></textarea>
+                <div class="validation-message" id="validation3">Пожалуйста, напиши свой ответ</div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goToScreen('question2Screen')">← Назад</button>
+                <button class="btn btn-primary" onclick="nextQuestion(3)">Далее →</button>
+            </div>
+        </div>
+
+        <!-- Question 4: Radio Buttons -->
+        <div class="screen" id="question4Screen">
+            <div class="question-card">
+                <div class="question-number">Вопрос 4 из 4</div>
+                <h2 class="question-text">Готова ли ты продолжить сотрудничество и завершить процесс?</h2>
+                <div class="radio-group">
+                    <label class="radio-item" id="radioItem1">
+                        <input type="radio" name="readiness" value="Да, полностью готова" onchange="toggleRadio(this)">
+                        <span class="radio-emoji">✅</span>
+                        <span class="radio-label">Да, полностью готова</span>
+                    </label>
+                    <label class="radio-item" id="radioItem2">
+                        <input type="radio" name="readiness" value="Да, но с вопросами" onchange="toggleRadio(this)">
+                        <span class="radio-emoji">🤔</span>
+                        <span class="radio-label">Да, но с вопросами</span>
+                    </label>
+                    <label class="radio-item" id="radioItem3">
+                        <input type="radio" name="readiness" value="Нужно подумать" onchange="toggleRadio(this)">
+                        <span class="radio-emoji">💭</span>
+                        <span class="radio-label">Нужно подумать</span>
+                    </label>
+                    <label class="radio-item" id="radioItem4">
+                        <input type="radio" name="readiness" value="Хочу поговорить с оператором" onchange="toggleRadio(this)">
+                        <span class="radio-emoji">💬</span>
+                        <span class="radio-label">Хочу поговорить с оператором</span>
+                    </label>
+                </div>
+                <div class="validation-message" id="validation4">Пожалуйста, выбери один вариант</div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goToScreen('question3Screen')">← Назад</button>
+                <button class="btn btn-primary" onclick="showSummary()">Просмотреть ответы →</button>
+            </div>
+        </div>
+
+        <!-- Summary Screen -->
+        <div class="screen" id="summaryScreen">
+            <div class="summary-card">
+                <h2 class="summary-title">Твои ответы</h2>
+                <div class="summary-item">
+                    <div class="summary-question">Вопрос 1: Оценка опыта</div>
+                    <div class="summary-answer summary-stars" id="summaryRating"></div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-question">Вопрос 2: Сложные моменты</div>
+                    <div class="summary-answer" id="summaryDifficulty"></div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-question">Вопрос 3: Предложения по улучшению</div>
+                    <div class="summary-answer" id="summaryImprovements"></div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-question">Вопрос 4: Готовность продолжить</div>
+                    <div class="summary-answer" id="summaryReadiness"></div>
+                </div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="goToScreen('question4Screen')">← Изменить ответы</button>
+                <button class="btn btn-primary" onclick="submitSurvey()">Отправить результаты ✓</button>
+            </div>
+        </div>
+
+        <!-- Completion Screen -->
+        <div class="screen" id="completionScreen">
+            <div class="completion-screen">
+                <span class="completion-icon">✨</span>
+                <h1 class="completion-title">Спасибо за твои ответы, Нелли!</h1>
+                <p class="completion-text">
+                    Я лично проверю твои ответы и свяжусь с тобой в ближайшее время, чтобы обсудить всё, что тебя волнует. 💪✨
+                </p>
+                <p class="completion-subtitle">Твои ответы помогут нам сделать всё ещё лучше!</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Survey state
+        const surveyData = {
+            rating: 0,
+            difficulties: [],
+            improvements: '',
+            readiness: ''
+        };
+
+        let currentScreen = 'welcomeScreen';
+
+        // Update progress bar
+        function updateProgress() {
+            const screens = ['welcomeScreen', 'question1Screen', 'question2Screen', 'question3Screen', 'question4Screen', 'summaryScreen', 'completionScreen'];
+            const currentIndex = screens.indexOf(currentScreen);
+            const progress = (currentIndex / (screens.length - 1)) * 100;
+            document.getElementById('progressBar').style.width = progress + '%';
+        }
+
+        // Screen navigation
+        function goToScreen(screenId) {
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.classList.remove('active');
+            });
+            
+            setTimeout(() => {
+                document.getElementById(screenId).classList.add('active');
+                currentScreen = screenId;
+                updateProgress();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 100);
+        }
+
+        // Start survey
+        function startSurvey() {
+            goToScreen('question1Screen');
+        }
+
+        // Star rating
+        function selectStar(rating) {
+            surveyData.rating = rating;
+            const stars = document.querySelectorAll('.star');
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('active');
+                } else {
+                    star.classList.remove('active');
+                }
+            });
+            hideValidation('validation1');
+        }
+
+        // Checkbox toggle
+        function toggleCheckbox(checkbox) {
+            const parent = checkbox.closest('.checkbox-item');
+            if (checkbox.checked) {
+                parent.classList.add('checked');
+            } else {
+                parent.classList.remove('checked');
+            }
+            hideValidation('validation2');
+        }
+
+        // Toggle other input
+        function toggleOtherInput(checkbox) {
+            const otherInput = document.getElementById('otherInput');
+            if (checkbox.checked) {
+                otherInput.style.display = 'block';
+            } else {
+                otherInput.style.display = 'none';
+                otherInput.value = '';
+            }
+        }
+
+        // Radio toggle
+        function toggleRadio(radio) {
+            document.querySelectorAll('.radio-item').forEach(item => {
+                item.classList.remove('checked');
+            });
+            if (radio.checked) {
+                radio.closest('.radio-item').classList.add('checked');
+            }
+            hideValidation('validation4');
+        }
+
+        // Validation
+        function showValidation(id) {
+            document.getElementById(id).classList.add('show');
+        }
+
+        function hideValidation(id) {
+            document.getElementById(id).classList.remove('show');
+        }
+
+        // Next question
+        function nextQuestion(questionNum) {
+            let isValid = true;
+            
+            if (questionNum === 1) {
+                if (surveyData.rating === 0) {
+                    showValidation('validation1');
+                    isValid = false;
+                } else {
+                    goToScreen('question2Screen');
+                }
+            } else if (questionNum === 2) {
+                const checkboxes = document.querySelectorAll('input[name="difficulty"]:checked');
+                if (checkboxes.length === 0) {
+                    showValidation('validation2');
+                    isValid = false;
+                } else {
+                    surveyData.difficulties = [];
+                    checkboxes.forEach(cb => {
+                        if (cb.value === 'Что-то другое') {
+                            const otherText = document.getElementById('otherInput').value.trim();
+                            if (otherText) {
+                                surveyData.difficulties.push('Что-то другое: ' + otherText);
+                            } else {
+                                surveyData.difficulties.push(cb.value);
+                            }
+                        } else {
+                            surveyData.difficulties.push(cb.value);
+                        }
+                    });
+                    goToScreen('question3Screen');
+                }
+            } else if (questionNum === 3) {
+                const improvements = document.getElementById('textareaInput').value.trim();
+                if (improvements === '') {
+                    showValidation('validation3');
+                    isValid = false;
+                } else {
+                    surveyData.improvements = improvements;
+                    goToScreen('question4Screen');
+                }
+            }
+        }
+
+        // Show summary
+        function showSummary() {
+            const radio = document.querySelector('input[name="readiness"]:checked');
+            if (!radio) {
+                showValidation('validation4');
+                return;
+            }
+            
+            surveyData.readiness = radio.value;
+            
+            // Populate summary
+            document.getElementById('summaryRating').textContent = '⭐️'.repeat(surveyData.rating);
+            document.getElementById('summaryDifficulty').textContent = surveyData.difficulties.join(', ');
+            document.getElementById('summaryImprovements').textContent = surveyData.improvements;
+            document.getElementById('summaryReadiness').textContent = surveyData.readiness;
+            
+            goToScreen('summaryScreen');
+        }
+
+        // Submit survey
+        function submitSurvey() {
+            const button = event.target;
+            button.disabled = true;
+            button.textContent = 'Отправка...';
+            
+            // Simulate submission
+            setTimeout(() => {
+                goToScreen('completionScreen');
+                button.disabled = false;
+                button.innerHTML = 'Отправить результаты ✓';
+            }, 1500);
+        }
+
+        // Initialize
+        updateProgress();
+    </script>
+</body>
+</html>
